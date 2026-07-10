@@ -1,0 +1,266 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* common style */
+.common-btn {
+    background-color: #FD6E0A;
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 22px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.outline-btn {
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 22px;
+    color: #FD6E0A;
+    border: 1px solid #FD6E0A;
+    cursor: pointer;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+
+
+}
+
+
+header {
+    background-color: rgb(240, 238, 235);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 12px 0;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 32px;
+}
+
+.logo-r {
+    color: #FD6E0A;
+}
+
+ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    gap: 10px
+}
+
+ul li a {
+    text-decoration: none;
+    color: #474747;
+}
+
+/* hero section style */
+.hero-parent-root {
+    background-color: #f7f5f5;
+}
+
+.hero-parent-root {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f7f5f5;
+    margin-bottom: 80px;
+}
+
+.hero-left-p-1 {
+    font-size: 25px;
+    font-weight: 575;
+}
+
+.hero-left h2 {
+    font-weight: bold;
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.hero-left-btn-parent {
+    margin-top: 20px;
+}
+
+
+
+
+/* about us css */
+.about-parent {
+    background-color: #f7f5f5;
+    margin: 70 auto;
+    border-radius: 10px;
+    padding: 80px;
+    text-align: center;
+    margin-top: 80px;
+    /* margin-bottom: 40px; */
+}
+
+.about-parent p {
+    margin: 10px;
+}
+
+.about-box-parent {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.about-box-parent .box {
+    background-color: #e2dede;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* what i do section */
+
+.what-i-do-parent {
+    margin: 60px auto;
+    text-align: center;
+}
+
+.what-i-do-card-container {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+}
+
+.what-i-do-card-container .what-i-do-card {
+    border: 2px solid #FD6E0A;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.what-i-do-card-container .what-i-do-card h2 {
+    margin: 8px;
+}
+
+.what-i-do-card-container .what-i-do-card p {
+    color: #757575;
+    font-size: 15px;
+}
+
+
+/* amazing work section style */
+.my-amazing-parent h2 {
+    text-align: center;
+}
+
+.gellary {
+    margin-top: 20px;
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 250px;
+    grid-template-areas:
+        "two one three"
+        "four one five"
+        "four six five"
+
+
+
+}
+
+.gellary img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover
+}
+
+.box-1 {
+    grid-area: one;
+}
+
+.box-2 {
+    grid-area: two;
+}
+
+.box-3 {
+    grid-area: three;
+}
+
+.box-4 {
+    grid-area: four;
+}
+
+.box-5 {
+    grid-area: five;
+}
+
+.box-6 {
+    grid-area: six;
+}
+
+
+/* footer style */
+.footer {
+    margin-top: 80px;
+    padding: 70px 60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    background: #f8f8f8;
+    border-radius: 20px;
+    align-items: center;
+}
+
+/* Left Side */
+
+footer {
+    text-align: center;
+    margin-top: 70px !important;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: space-between;
+    gap: 15px;
+    background-color: #f7f5f5;
+}
+
+.footer-left {
+    margin: 10px 0;
+}
+
+.footer-right {
+    margin: 10px 0;
+}
+
+footer form {
+    padding: 20px;
+}
+
+footer form input,
+textarea {
+    outline: none;
+    border: none;
+    display: block;
+    width: 100%;
+    margin-bottom: 8px;
+    background-color: white;
+    border-radius: 8px;
+    padding: 8px 15px;
+}
+
+.footer-icon-parent {
+    color: #674b38;
+    font-size: 25px;
+}
